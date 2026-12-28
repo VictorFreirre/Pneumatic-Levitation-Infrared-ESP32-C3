@@ -1,5 +1,17 @@
 # Levitator PID: Infrared + ESP32
 
+<a href="https://certification.oshwa.org/br000026.html">
+  <img src="docs/oshw-BR000026.svg" alt="OSHWA certified BR000026" width="150">
+</a>
+
+**OSHWA certified open source hardware: UID [BR000026](https://certification.oshwa.org/br000026.html)**
+
+| Part | License |
+|---|---|
+| Hardware | CERN-OHL-P v2 |
+| Software | MIT |
+| Documentation | CC BY 4.0 |
+
 Code and data of a course project (TE331, Electronic Instrumentation, UFPR): a 3D-printed spool levitates inside an acrylic tube. Its height is measured by an infrared time-of-flight laser sensor (VL53L0X), and a Delta BFB1012EH blower, driven by PWM from an ESP32-C3, keeps it suspended.
 
 The final control combines PID, Smith predictor, equilibrium and trajectory feedforward, overdrive and integrator reset. In closed loop, at setpoints of 15 and 33 cm (30% and 70% of the range), the steady-state error stayed below 0.31% of the range and the overshoot between 1.8% and 7.0%.

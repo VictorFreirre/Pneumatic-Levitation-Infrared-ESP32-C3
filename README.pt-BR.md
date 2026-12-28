@@ -1,5 +1,17 @@
 # Levitador PID: Infrared + ESP32
 
+<a href="https://certification.oshwa.org/br000026.html">
+  <img src="docs/oshw-BR000026.svg" alt="OSHWA BR000026 certificado" width="150">
+</a>
+
+**Hardware de código aberto certificado pela OSHWA: UID [BR000026](https://certification.oshwa.org/br000026.html)**
+
+| Parte | Licença |
+|---|---|
+| Hardware | CERN-OHL-P v2 |
+| Software | MIT |
+| Documentação | CC BY 4.0 |
+
 Códigos e dados do projeto da disciplina de Instrumentação Eletrônica (TE331, UFPR): um carretel impresso em 3D levita dentro de um tubo de acrílico. A altura é medida por um sensor laser infravermelho de tempo de voo (VL53L0X) e controlada pela rotação de um *blower* Delta BFB1012EH, comandado por PWM a partir de um ESP32-C3.
 
 O controle final combina PID, preditor de Smith, *feedforward* de equilíbrio e de trajetória, *overdrive* e *reset* do integrador. Em malha fechada, nas referências de 15 e 33 cm (30% e 70% da faixa), o erro de regime ficou abaixo de 0,31% da faixa e o sobressinal entre 1,8% e 7,0%.

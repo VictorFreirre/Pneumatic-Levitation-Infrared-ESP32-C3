@@ -20,7 +20,7 @@ The final control combines PID, Smith predictor, equilibrium and trajectory feed
 
 [Watch the video](docs/media/levitador_em_voo.mp4) of it levitating.
 
-Authors: Victor Lima Freire and Matheus Freitas dos Santos (Electrical Engineering, UFPR). The ESP32-C3 program, the simulations and the analysis scripts were developed with the aid of Claude Code (Anthropic).
+Authors: [Victor Lima Freire](https://github.com/VictorFreirre) and [Matheus Freitas dos Santos](https://github.com/matheusbogochaves200-sketch) (Electrical Engineering, UFPR). The ESP32-C3 program, the simulations and the analysis scripts were developed with the aid of Claude Code (Anthropic).
 
 Versão em português: [README.pt-BR.md](README.pt-BR.md).
 
